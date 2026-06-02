@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>التذوق الجمالي وتحليل الفن | موسوعة شاملة</title>
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f6f5f2;
+      font-family: 'Inter', sans-serif;
+      color: #1e1e2a;
+      line-height: 1.55;
+    }
+
+    /* smooth container */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 2rem;
+    }
+
+    /* header hero */
+    .hero {
+      background: linear-gradient(135deg, #1f2b3c, #2c3e4e);
+      color: white;
+      border-radius: 2.5rem;
+      padding: 2.5rem 2rem;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 20px 35px -12px rgba(0,0,0,0.2);
+    }
+    .hero h1 {
+      font-size: 2.6rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .hero h1 i {
+      font-size: 2.4rem;
+      color: #f4cda6;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      max-width: 85%;
+    }
+
+    /* section style */
+    .section {
+      background: white;
+      border-radius: 1.8rem;
+      padding: 2rem 2rem;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.03), 0 2px 6px rgba(0,0,0,0.05);
+      transition: all 0.2s;
+      border: 1px solid #eaecef;
+    }
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      border-right: 7px solid #c17b4c;
+      padding-right: 1.2rem;
+      margin-bottom: 1.8rem;
+      color: #2c3e4e;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+    .section-title i {
+      color: #c17b4c;
+      font-size: 1.8rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.8rem;
+      margin-top: 1rem;
+    }
+    .card {
+      background: #fefcf9;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      transition: 0.2s;
+      border: 1px solid #e9e3da;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.02);
+    }
+    .card h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #2c3e4e;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card h3 i {
+      color: #c17b4c;
+      font-size: 1.4rem;
+    }
+    .badge {
+      display: inline-block;
+      background: #e9e3da;
+      padding: 0.25rem 0.9rem;
+      border-radius: 30px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #5b3e2b;
+    }
+    .term {
+      background: #f1e9e1;
+      font-weight: 700;
+      padding: 0.1rem 0.4rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      color: #8b5a2e;
+    }
+    .mindmap {
+      background: #fef8ef;
+      border-radius: 1.8rem;
+      padding: 1.8rem;
+      margin: 2rem 0 1rem;
+      border: 1px dashed #d4bc9a;
+    }
+    .mindmap-title {
+      font-weight: 800;
+      font-size: 1.3rem;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .flex-mind {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .mind-node {
+      background: white;
+      border-radius: 2rem;
+      padding: 0.7rem 1.4rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      font-weight: 600;
+      border: 1px solid #e2cfb5;
+    }
+    .step-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: space-between;
+      margin: 1.5rem 0;
+    }
+    .step {
+      flex: 1;
+      background: #f9f6f0;
+      border-radius: 1.2rem;
+      padding: 1.2rem;
+    }
+    .answer-key {
+      background: #eef3f0;
+      border-right: 5px solid #638a6f;
+      padding: 1.2rem 1.5rem;
+      border-radius: 1.2rem;
+      margin: 1.2rem 0;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 0.5rem 1.5rem;
+      color: #5f6c7a;
+      font-size: 0.9rem;
+      border-top: 1px solid #dbd6cf;
+      margin-top: 1rem;
+    }
+    @media (max-width: 760px) {
+      .container { padding: 1rem; }
+      .hero h1 { font-size: 1.9rem; }
+      .section-title { font-size: 1.5rem; }
+    }
+    hr {
+      margin: 1.2rem 0;
+      border-color: #e2dcd3;
+    }
+    .list-styled {
+      list-style: none;
+      padding-right: 0;
+    }
+    .list-styled li {
+      padding: 0.5rem 0;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .list-styled li i {
+      color: #c17b4c;
+      width: 1.5rem;
+      font-size: 1rem;
+      margin-top: 0.2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- Hero header -->
+  <div class="hero">
+    <h1><i class="fas fa-palette"></i> التذوق الجمالي · تحليل الفن</h1>
+    <p>مرجع شامل لأسئلة الامتحان النهائي 2026 – مكونات التذوق، نظرية بانوفسكي، مدارس الفن التشكيلي، ومفاتيح الإجابة النقدية</p>
+  </div>
+
+  <!-- 1. مكونات التذوق الجمالي -->
+  <div class="section">
+    <div class="section-title"><i class="fas fa-cubes"></i> مكونات التذوق الجمالي (أساس التذوق)</div>
+    <div class="card-grid">
+      <div class="card"><h3><i class="fas fa-eye"></i> 1. المكون الحسي</h3><div class="badge">Perceptual</div><p>الإدراك الأولى عبر الحواس (البصر): رؤية الألوان، الخطوط، الأشكال، الملمس، التوازن، الحركة. <span class="term">يوجّه الانتباه الأولي</span> نحو العمل الفني.</p></div>
+      <div class="card"><h3><i class="fas fa-brain"></i> 2. المكون المعرفي</h3><div class="badge">Cognitive</div><p>تحليل وفهم العناصر، تفسير المعنى، دراسة الموضوع والبنية، التناسب، الكتلة والفراغ، مقارنة الأعمال. <span class="term">يكشف المعنى</span> وينظم الفكرة.</p></div>
+      <div class="card"><h3><i class="fas fa-heart"></i> 3. المكون الوجداني</h3><div class="badge">Affective</div><p>الجانب العاطفي: المتعة الجمالية، الدهشة، الحزن، الإعجاب، الإثارة، الارتباط الشخصي، الإحساس بالقيم الإنسانية. يمنح <span class="term">العمق والتأثير</span>.</p></div>
+      <div class="card"><h3><i class="fas fa-gavel"></i> 4. المكون النقدي</h3><div class="badge">Judgment</div><p>إصدار حكم جمالي مبني على معايير ومعرفة: تقييم الجودة، الإبداع، تبرير الرأي. <span class="term">ينقل من الإعجاب إلى الإدراك الجمالي</span>.</p></div>
+    </div>
+    <div class="mindmap">
+      <div class="mindmap-title"><i class="fas fa-project-diagram"></i> خريطة ذهنية: التكامل بين المكونات</div>
+      <div class="flex-mind">
+        <div class="mind-node">حسي → انتباه</div>
+        <div class="mind-node">معرفي → تفسير + معنى</div>
+        <div class="mind-node">وجداني → عمق + تأثير</div>
+        <div class="mind-node">نقدي → حكم مبرر</div>
+      </div>
+      <p style="margin-top: 0.8rem; font-size:0.9rem;">علاقة تكاملية: لا تعمل منفردة – تتداخل لإنتاج تذوق كامل.</p>
+    </div>
+  </div>
+
+  <!-- 2. نظرية بانوفسكي + تحليل الأعمال الفنية -->
+  <div class="section">
+    <div class="section-title"><i class="fas fa-chalkboard-user"></i> تحليل الأعمال الفنية – نظرية بانوفسكي (ثلاثة معانٍ)</div>
+    <div class="card-grid">
+      <div class="card"><h3><i class="fas fa-question-circle"></i> المعنى الأولي</h3><p><span class="term">ماذا أرى؟</span> وصف ظاهري دقيق، أشخاص، ألوان، أشكال دون حكم. مثال: رجل، امرأة، ثعبان، تفاحة.</p></div>
+      <div class="card"><h3><i class="fas fa-landmark"></i> المعنى الثانوي</h3><p><span class="term">ما القصة / الرمز التقليدي؟</span> ربط بالثقافة والدين: مثل قصة آدم وحواء، أو طقس ديني. يُفهم من خلال معرفة الحدث والبيئة.</p></div>
+      <div class="card"><h3><i class="fas fa-crown"></i> المعنى الحقيقي (الجوهري)</h3><p><span class="term">ماذا أراد الفنان حقاً؟</span> السياق التاريخي، فلسفة العصر، نفسية الفنان، الظروف الاجتماعية. يُقرأ بالمراجع وكيفية حياة الناس وقتها.</p></div>
+    </div>
+    <div class="answer-key">
+      <i class="fas fa-key" style="margin-left: 0.5rem;"></i> <strong>مفتاح لغز اللوحة:</strong> البحث عن صفة مشتركة، تعقب الآثار الغامضة، فهم العلاقات بين العناصر للوصول إلى الجوهر.
+    </div>
+    <hr>
+    <div><i class="fas fa-list-ol"></i> <strong>خطوات تحليل العمل الفني (4 مراحل عملية):</strong></div>
+    <div class="step-row">
+      <div class="step"><i class="fas fa-align-left"></i> <strong>الوصف</strong><br>ملاحظة أولية دقيقة، دون حكم: الألوان، الخطوط، الشخصيات، الأشكال.</div>
+      <div class="step"><i class="fas fa-chart-line"></i> <strong>التحليل</strong><br>دراسة التنظيم: كيف نظم الفنان العناصر؟ التوازن، الإيقاع، تأثير الألوان.</div>
+      <div class="step"><i class="fas fa-comment-dots"></i> <strong>التفسير</strong><br>فهم المعاني والرموز، الشعور الذي ينقله العمل، القصة أو الفكرة.</div>
+      <div class="step"><i class="fas fa-star"></i> <strong>الحكم / التقويم</strong><br>إصدار رأي مدروس: هل العمل ناجح فنيًا وفكريًا؟ يحقق الهدف الجمالي؟</div>
+    </div>
+  </div>
+
+  <!-- 3. مدارس الفن التشكيلي (الأساسيات الكبرى) -->
+  <div class="section">
+    <div class="section-title"><i class="fas fa-landmark"></i> المدارس الفنية – الخصائص، الرواد، المصطلحات</div>
+    
+    <!-- كارتات المدارس -->
+    <div class="card-grid">
+      <!-- الكلاسيكية -->
+      <div class="card"><h3><i class="fas fa-greek-helmet"></i> الكلاسيكية (Classicism)</h3><div class="badge">القرن 15-16 · النهضة الذهبية</div><p><span class="term">الفكرة:</span> محاكاة الواقع ولكن لتجسيد الجمال المثالي، يخضع الجمال للعقل لا الخيال. <br><span class="term">الخصائص:</span> الانسجام، الترتيب، رفض الخيال غير المفيد، موضوعات تاريخية وأسطورية، جسد الرجل مثالي والمرأة بالجمال والأنوثة. <br><span class="term">رواد:</span> ليوناردو دافنشي (العشاء الأخير، الموناليزا)، مايكل أنجلو (تمثال موسى، النبي داود)، رفائيل (مدرسة أثينا)، جاك لوي ديفيد (الإخوة هوراس).</p></div>
+      
+      <!-- الواقعية -->
+      <div class="card"><h3><i class="fas fa-camera"></i> الواقعية (Realism)</h3><div class="badge">القرن 19 · 1819-1877</div><p><span class="term">الفكرة:</span> نقل الواقع كما هو بدون تجميل أو مثالية. <span class="term">الخصائص:</span> موضوعات من الحياة اليومية (الفقر، الجهل، الظلم)، دقة نقل الواقع، رفض الخيال، استخدام الألوان ودرجاتها، الابتعاد عن التظليل التقليدي، التركيز على قضايا مجتمعية وطرح حلول. <br><span class="term">الفرق الجوهري:</span> الكلاسيكية: مثالي + جميل، الواقعية: حقيقي + صادق حتى لو قبيح.</p></div>
+      
+      <!-- الانطباعية -->
+      <div class="card"><h3><i class="fas fa-sun"></i> الانطباعية (Impressionism)</h3><div class="badge">نشأت 1872 · كلود مونيه</div><p><span class="term">سبب التسمية:</span> لوحة "انطباع، شروق الشمس". <span class="term">فكرة:</span> نقل الانطباع الأول العابر للحظة في الهواء الطلق. <span class="term">الخصائص:</span> الخروج من المرسم، الرسم في الطبيعة، سرعة التنفيذ قبل تغير الضوء، الضوء هو العنصر الأهم، الألوان النقية غير الممزوجة توضع بجانب بعضها (تختلط بصرياً)، إلغاء الظلال السوداء واستبدالها بألوان مكملة، إهمال الخط وظهور ضربات الفرشاة. <br><span class="term">الرواد:</span> كلود مونيه، فنسنت فان جوخ، بول سيزان، بول غوغان.</p></div>
+      
+      <!-- التكعيبية -->
+      <div class="card"><h3><i class="fas fa-cube"></i> التكعيبية (Cubism)</h3><div class="badge">بابلو بيكاسو · مؤسسها الفعلي</div><p><span class="term">النظرية:</span> الهندسة أصل الأجساد (نظرية التبلور المعدنية). <span class="term">فكرة:</span> تحويل الأجسام إلى أشكال هندسية (مكعبات، كرات، أسطوانات) وتعدد زوايا الرؤية في آن واحد. <span class="term">الخصائص:</span> سطوح متداخلة، الخط الهندسي الحاد، التسطح (إلغاء البعد الثالث)، عدم التركيز على الشيء نفسه بل على شكله المستقل. <span class="term">الهدف:</span> تحرير الشكل من الواقع البصري. </p></div>
+      
+      <!-- الوحشية -->
+      <div class="card"><h3><i class="fas fa-dragon"></i> الوحشية (Fauvism)</h3><div class="badge">1905-1907 · "وحوش" بسبب الألوان</div><p><span class="term">الفكرة:</span> التحرر من الألوان الطبيعية، التعبير عن المشاعر الداخلية عبر الألوان الصارخة غير الواقعية. <span class="term">الخصائص:</span> ألوان نقية مباشرة (أصفر، أحمر، أزرق) توضع بشكل مسطح، تبسيط الأشكال، إلغاء الظلال التقليدية، التعبير الانفعالي العنيف. الفنانون يرفضون التصوير الواقعي المباشر ويبحثون عن الصدمة البصرية.</p></div>
+    </div>
+    
+    <div class="mindmap" style="margin-top: 1rem;">
+      <div class="mindmap-title"><i class="fas fa-magnifying-glass"></i> مفاتيح التمييز بين المدارس – للإجابة النموذجية</div>
+      <ul class="list-styled">
+        <li><i class="fas fa-check-circle"></i> <strong>كلاسيكية</strong> : عقلانية · جمال مثالي · ترتيب صارم · موضوعات تاريخية/أسطورية · رفع الخيال اللامفيد.</li>
+        <li><i class="fas fa-check-circle"></i> <strong>واقعية</strong> : تصوير قاسٍ للواقع · هموم مجتمعية · لا مثالية · نقل دقيق.</li>
+        <li><i class="fas fa-check-circle"></i> <strong>انطباعية</strong> : ضوء ولون · انطباع لحظي · ألوان نقية · لا ظلال سوداء · هواء طلق.</li>
+        <li><i class="fas fa-check-circle"></i> <strong>تكعيبية</strong> : هندسة · تحليل الأشكال من عدة زوايا · تجزئة وتسطيح.</li>
+        <li><i class="fas fa-check-circle"></i> <strong>وحشية</strong> : لون صارخ غير طبيعي · تعبير ذاتي · بساطة أشكال.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 4. أثر التذوق الفني في حياتنا + الخاتمة -->
+  <div class="section">
+    <div class="section-title"><i class="fas fa-leaf"></i> دور التذوق الجمالي يومياً</div>
+    <p>الفن ليس فقط في المتاحف، بل في كل مكان: <span class="term">تصميم البيئة</span> (العمارة، الحدائق العامة، الإعلانات التجارية، الشوارع). التذوق يساعدنا على:</p>
+    <ul class="list-styled">
+      <li><i class="fas fa-thumbs-up"></i> الحكم على الجمال الوظيفي – الراحة النفسية والبصرية.</li>
+      <li><i class="fas fa-chart-simple"></i> فهم كيف تستخدم الشركات الألوان والرموز للتأثير في السلوك.</li>
+      <li><i class="fas fa-brain"></i> تطوير الذائقة والقدرة على النقد البصري، تكوين رأي خاص.</li>
+      <li><i class="fas fa-seedling"></i> تهذيب النفس وتنمية التفكير الإيجابي تجاه الحياة.</li>
+    </ul>
+    <div class="answer-key">
+      <i class="fas fa-graduation-cap"></i> <strong>خلاصة المادة (ما يجب تذكره للامتحان):</strong>
+      <ul style="margin-top: 0.6rem; margin-right: 1.2rem;">
+        <li>✓ التذوق عملية فلسفية وعملية تشمل الحس، العاطفة، التحليل، الحكم.</li>
+        <li>✓ نظرية بانوفسكي: المعنى الأولي (وصف) ← الثانوي (رمز/قصة) ← الحقيقي (السياق العميق).</li>
+        <li>✓ تحليل العمل الفني يمر بـ 4 مراحل: وصف، تحليل، تفسير، تقويم.</li>
+        <li>✓ المدارس الخمسة: كلاسيكية، واقعية، انطباعية، تكعيبية، وحشية – لكل منهم خصائص مميزة ورواد ثابتون.</li>
+        <li>✓ التأثير الجمالي يُهذب الذائقة ويغير أنماط التفكير واتجاهات المتلقي.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 5. مسرد سريع للمصطلحات المهمة (قائمة مركزة) -->
+  <div class="section">
+    <div class="section-title"><i class="fas fa-graduation-cap"></i> المصطلحات الجوهرية – للتفوق في أي سؤال</div>
+    <div class="card-grid">
+      <div class="card"><i class="fas fa-fire"></i> <strong style="display: block;">مكونات التذوق:</strong> حسي (إدراك حسي أولي) · معرفي (تحليل و تفسير) · وجداني (عاطفة ومتعة) · نقدي (حكم وتقييم).</div>
+      <div class="card"><i class="fas fa-water"></i> <strong style="display: block;">بانوفسكي (المعاني):</strong> أولي (طبيعي) ← ثانوي (ثقافي/تقليدي) ← حقيقي (جوهري، قراءة السياق).</div>
+      <div class="card"><i class="fas fa-paintbrush"></i> <strong style="display: block;">خطوات التحليل الأربعة:</strong> وصف ، تحليل ، تفسير ، حكم – كل خطوة لها أسئلتها المميزة.</div>
+      <div class="card"><i class="fas fa-shapes"></i> <strong style="display: block;">مفاهيم مدارسية هامة:</strong> الكمال الجسدي (كلاسيكي)، رفض الظلال السوداء (انطباعي)، تبسيط هندسي (تكعيبي)، لون غير واقعي صارخ (وحشي)، الانحياز للقضايا الاجتماعية (واقعي).</div>
+    </div>
+    <p class="badge" style="margin-top:1rem; background:#dfd4c8;"><i class="fas fa-lightbulb"></i> تذكر: في أي تحليل نقدي، اربط دائمًا بين المكون الحسي والمعرفي والوجداني قبل إصدار الحكم النقدي – هذا هو مفتاح الإجابة الشاملة.</p>
+  </div>
+  
+  <footer>
+    تم تصميمه بواسطة ماسة المحاسنة <i class="fas fa-vector-square"></i> · تلخيص كامل
+  </footer>
+</div>
+</body>
+</html>
